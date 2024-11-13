@@ -13,5 +13,5 @@ Webpack Nedir? Next.js ile Webpack Kullanımı — Başlangıç 1
 
 Webpack Plugin Kullanımı — Webpack 2
 
-[Ucuz Antalya Otelleri](https://www.neredekal.com/antalya-otelleri/)
+[Ucuz Antalya Otelleri](https://github.com/emreozkandev/test/wiki/Ucuz-Antalya-Otelleri)
 
