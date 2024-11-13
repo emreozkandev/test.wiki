@@ -15,3 +15,7 @@ Webpack Plugin Kullanımı — Webpack 2
 
 [Ucuz Antalya Otelleri](https://github.com/emreozkandev/test/wiki/Ucuz-Antalya-Otelleri)
 
+[https://github.com/emreozkandev/test/wiki/Alanya-Otelleri](https://github.com/emreozkandev/test/wiki/Alanya-Otelleri)
+
+[Kaş Otelleri](https://github.com/emreozkandev/test/wiki/Ka%C5%9F-Otelleri)
+
